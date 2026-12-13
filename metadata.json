@@ -1,0 +1,6 @@
+{
+  "name": "魂斗罗：钢铁丛林 HD (Contra: Iron Jungle HD)",
+  "description": "经典2D高清重制版魂斗罗横版动作射击游戏，支持单人突击、本地双人及WebSocket实时双人在线联机，内置6大经典武器与3阶武器升级系统。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
